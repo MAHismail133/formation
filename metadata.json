@@ -1,0 +1,6 @@
+{
+  "name": "Planning Formations ITComp",
+  "description": "Application interactive de planification de formations pour ITComp avec exportations Excel, HTML, impression et personnalisation avancée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
